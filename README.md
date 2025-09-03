@@ -1,6 +1,52 @@
-# Welcome to your Expo app 👋
+# KuePass Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native mobile application for event management and ticket validation, built with Expo.
+
+## Features
+
+- **Event Management**: Create and manage events
+- **Ticket Validation**: Validate tickets using QR codes or external scanners
+- **Bluetooth Integration**: Connect to external Bluetooth devices for printing and scanning
+- **Analytics**: View event attendance and user statistics
+- **CSV Export**: Export registered users data to CSV format for analysis
+
+## CSV Export Feature
+
+The app includes a CSV export functionality that allows you to export all registered users data for any event. Here's how it works:
+
+### How to Export CSV
+
+1. Navigate to an event's details page
+2. Go to the "Analytics" tab
+3. Select "Registered Users" sub-tab
+4. Click the "Export as csv" button
+5. The app will:
+   - Fetch all registered users data for the event
+   - Convert the data to CSV format
+   - Generate a timestamped filename
+   - Open the device's share dialog to save or share the file
+
+### CSV Data Fields
+
+The exported CSV includes the following fields:
+- ID
+- Name
+- Email
+- Phone Number
+- Registration Date
+- Ticket Type
+- Payment Status
+- Ticket Code
+- Is Validated
+- Validated At
+
+### Technical Implementation
+
+- Uses `expo-file-system` for file operations
+- Uses `expo-sharing` for file sharing
+- Properly escapes CSV values to handle special characters
+- Includes error handling and user feedback
+- Works on both Android and iOS devices
 
 ## Get started
 
